@@ -13,7 +13,7 @@ async function callLLM(system: string, userMessage: string, maxTokens = 4096) {
       'Content-Type': 'application/json',
     },
     body: JSON.stringify({
-      model: 'anthropic/claude-sonnet-4-6',
+      model: 'anthropic/claude-sonnet-4.6',
       max_tokens: maxTokens,
       messages: [
         { role: 'system', content: system },
