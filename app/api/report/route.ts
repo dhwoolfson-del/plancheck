@@ -1,12 +1,29 @@
 import { NextRequest, NextResponse } from 'next/server';
-import Anthropic from '@anthropic-ai/sdk';
 import Stripe from 'stripe';
 
-function getAnthropic() {
-  return new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
-}
 function getStripe() {
   return new Stripe(process.env.STRIPE_SECRET_KEY!, { apiVersion: '2025-02-24.acacia' as any });
+}
+
+async function callLLM(system: string, userMessage: string, maxTokens = 4096) {
+  const res = await fetch('https://openrouter.ai/api/v1/chat/completions', {
+    method: 'POST',
+    headers: {
+      'Authorization': `Bearer ${process.env.OPENROUTER_API_KEY}`,
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({
+      model: 'anthropic/claude-sonnet-4-6',
+      max_tokens: maxTokens,
+      messages: [
+        { role: 'system', content: system },
+        { role: 'user', content: userMessage },
+      ],
+    }),
+  });
+  const data = await res.json();
+  if (data.error) throw new Error(JSON.stringify(data.error));
+  return data.choices?.[0]?.message?.content || '';
 }
 
 const DETAILED_SYSTEM_PROMPT = `You are an expert UK planning consultant producing a detailed Permitted Development assessment report.
@@ -44,7 +61,7 @@ Produce a comprehensive, professional report in this exact JSON format:
     {
       "condition": "Description of condition",
       "detail": "Specific GPDO reference and what it means in practice",
-      "applies": true | false | "unknown"
+      "applies": true
     }
   ],
   "restrictions": [
@@ -73,7 +90,6 @@ export async function POST(req: NextRequest) {
   try {
     const { sessionId } = await req.json();
 
-    // Verify payment
     const stripe = getStripe();
     const session = await stripe.checkout.sessions.retrieve(sessionId);
     if (session.payment_status !== 'paid') {
@@ -95,15 +111,8 @@ DIMENSIONS: ${dimensions || 'Not specified'}
 
 Provide the full detailed report as JSON.`;
 
-    const client = getAnthropic();
-    const message = await client.messages.create({
-      model: 'claude-sonnet-4-6',
-      max_tokens: 4096,
-      system: DETAILED_SYSTEM_PROMPT,
-      messages: [{ role: 'user', content: userPrompt }],
-    });
+    const text = await callLLM(DETAILED_SYSTEM_PROMPT, userPrompt);
 
-    const text = message.content[0].type === 'text' ? message.content[0].text : '';
     const jsonMatch = text.match(/\{[\s\S]*\}/);
     if (!jsonMatch) {
       return NextResponse.json({ error: 'Failed to generate report' }, { status: 500 });
@@ -113,6 +122,6 @@ Provide the full detailed report as JSON.`;
     return NextResponse.json(report);
   } catch (error: any) {
     console.error('Report error:', error);
-    return NextResponse.json({ error: 'Report generation failed' }, { status: 500 });
+    return NextResponse.json({ error: 'Report generation failed', detail: error.message }, { status: 500 });
   }
 }

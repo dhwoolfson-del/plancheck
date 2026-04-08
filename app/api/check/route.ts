@@ -1,8 +1,24 @@
 import { NextRequest, NextResponse } from 'next/server';
-import Anthropic from '@anthropic-ai/sdk';
 
-function getClient() {
-  return new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
+async function callLLM(system: string, userMessage: string, maxTokens = 1024) {
+  const res = await fetch('https://openrouter.ai/api/v1/chat/completions', {
+    method: 'POST',
+    headers: {
+      'Authorization': `Bearer ${process.env.OPENROUTER_API_KEY}`,
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({
+      model: 'anthropic/claude-haiku-4-5-20251001',
+      max_tokens: maxTokens,
+      messages: [
+        { role: 'system', content: system },
+        { role: 'user', content: userMessage },
+      ],
+    }),
+  });
+  const data = await res.json();
+  if (data.error) throw new Error(JSON.stringify(data.error));
+  return data.choices?.[0]?.message?.content || '';
 }
 
 const SYSTEM_PROMPT = `You are an expert UK planning consultant specialising in Permitted Development rights under the Town and Country Planning (General Permitted Development) (England) Order 2015 (as amended).
@@ -73,17 +89,8 @@ DIMENSIONS: ${dimensions || 'Not specified'}
 
 Provide your assessment as JSON.`;
 
-    const client = getClient();
-    const message = await client.messages.create({
-      model: 'claude-haiku-4-5-20251001',
-      max_tokens: 1024,
-      system: SYSTEM_PROMPT,
-      messages: [{ role: 'user', content: userPrompt }],
-    });
+    const text = await callLLM(SYSTEM_PROMPT, userPrompt);
 
-    const text = message.content[0].type === 'text' ? message.content[0].text : '';
-
-    // Extract JSON from response
     const jsonMatch = text.match(/\{[\s\S]*\}/);
     if (!jsonMatch) {
       return NextResponse.json({ error: 'Failed to parse assessment' }, { status: 500 });
@@ -93,10 +100,6 @@ Provide your assessment as JSON.`;
     return NextResponse.json(result);
   } catch (error: any) {
     console.error('Check error:', error);
-    return NextResponse.json({
-      error: 'Assessment failed',
-      detail: error.message,
-      hasKey: !!process.env.ANTHROPIC_API_KEY
-    }, { status: 500 });
+    return NextResponse.json({ error: 'Assessment failed', detail: error.message }, { status: 500 });
   }
 }
