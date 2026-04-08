@@ -100,6 +100,6 @@ Provide your assessment as JSON.`;
     return NextResponse.json(result);
   } catch (error: any) {
     console.error('Check error:', error);
-    return NextResponse.json({ error: 'Assessment failed', detail: error.message }, { status: 500 });
+    return NextResponse.json({ error: 'Assessment failed. Please try again.' }, { status: 500 });
   }
 }
