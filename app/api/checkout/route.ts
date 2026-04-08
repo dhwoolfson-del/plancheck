@@ -15,14 +15,7 @@ export async function POST(req: NextRequest) {
       payment_method_types: ['card'],
       line_items: [
         {
-          price_data: {
-            currency: 'gbp',
-            product_data: {
-              name: 'PlanCheck Detailed Report',
-              description: 'Comprehensive planning permission assessment with GPDO references, measurements, conditions, and next steps.',
-            },
-            unit_amount: 499, // £4.99
-          },
+          price: 'price_1TJoi8FS4TIHa7ueOF4wmlUV', // £29 one-time — PlanCheck Pro Report
           quantity: 1,
         },
       ],
