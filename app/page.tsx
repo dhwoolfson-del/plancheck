@@ -181,7 +181,7 @@ export default function Home() {
               Get Honest Planning Advice
             </h1>
             <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
-              Know your options before you spend money on an architect. Impartial guidance from someone who'll tell you what others won't.
+              Know your options before you spend money on professionals. Impartial guidance from someone who'll tell you what others won't.
             </p>
             <button
               onClick={() => setStep(1)}
