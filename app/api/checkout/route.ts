@@ -9,13 +9,21 @@ export async function POST(req: NextRequest) {
   try {
     const body = await req.json();
     const origin = req.headers.get('origin') || 'http://localhost:3000';
+    const { email } = body; // Extract email if provided
 
     const stripe = getStripe();
-    const session = await stripe.checkout.sessions.create({
+    const sessionOptions: any = {
       payment_method_types: ['card'],
       line_items: [
         {
-          price: 'price_1TJoi8FS4TIHa7ueOF4wmlUV', // £29 one-time — PlanCheck Pro Report
+          price_data: {
+            currency: 'gbp',
+            product_data: {
+              name: 'PlanCheck Comprehensive Report',
+              description: 'Full planning assessment with detailed route recommendation',
+            },
+            unit_amount: 7900, // £79.00 in pence
+          },
           quantity: 1,
         },
       ],
@@ -25,7 +33,14 @@ export async function POST(req: NextRequest) {
       metadata: {
         formData: JSON.stringify(body),
       },
-    });
+    };
+
+    // If email is provided, pre-fill it in Stripe
+    if (email) {
+      sessionOptions.customer_email = email;
+    }
+
+    const session = await stripe.checkout.sessions.create(sessionOptions);
 
     return NextResponse.json({ url: session.url });
   } catch (error: any) {

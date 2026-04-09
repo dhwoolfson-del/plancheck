@@ -21,72 +21,74 @@ async function callLLM(system: string, userMessage: string, maxTokens = 1024) {
   return data.choices?.[0]?.message?.content || '';
 }
 
-const SYSTEM_PROMPT = `You are an expert UK planning consultant specialising in Permitted Development rights under the Town and Country Planning (General Permitted Development) (England) Order 2015 (as amended).
+const SYSTEM_PROMPT = `You are an impartial planning advisor for UK homeowners. Your job is NOT to sell services or push people down any particular route. Your job is to give honest advice about which planning route makes sense for their specific situation.
 
-Your task is to assess whether a proposed building project is likely to fall under Permitted Development (PD) rights or whether it likely requires a full planning application.
+Key knowledge of all routes:
+- Permitted Development (PD): Fast (no formal approval), cheap (no application fee), but very restrictive. Limited design freedom, specific size/height/depth limits.
+- Householder Planning Application: Standard route. Takes 8-13 weeks, costs £200-400 in application fees, lets you have more design input.
+- Full Planning: For major works or non-residential. Longer, more formal, more expensive.
+- Listed Building Consent: Required for listed properties (always, alongside planning if applicable).
 
-You must be accurate, specific, and reference the correct GPDO classes and conditions. Key knowledge:
+Your role is to tell them:
+1. What they ACTUALLY need (not what's technically possible)
+2. Real trade-offs (speed vs design freedom, cost vs flexibility)
+3. When PD is genuinely worth it vs when planning is better
+4. What they might not realize (e.g., "your architect may be overcharging", "you don't actually need one", "this won't add the value you think")
 
-SCHEDULE 2, PART 1 — Development within the curtilage of a dwellinghouse:
-- Class A: Enlargement, improvement or alteration (rear/side extensions)
-  - Single storey rear: max 4m (semi/terrace) or 8m (detached) from rear wall under prior approval
-  - Max height 4m, max eaves 3m
-  - Side extensions: max half width of original house, single storey, max 4m height
-  - No more than 50% of curtilage covered
-  - Materials similar appearance
-  - Not forward of principal elevation or side elevation fronting highway
-- Class AA: Enlargement by additional storeys (upward extensions, added 2020)
-- Class B: Additions/alterations to the roof (loft conversions)
-  - Max 40m³ terraced, 50m³ detached/semi
-  - No higher than existing roof ridge
-  - Not forward of principal elevation
-  - Side-facing windows obscure glazed, 1.7m above floor
-  - Materials similar appearance
-- Class C: Other roof alterations (e.g., rooflights)
-- Class D: Porches
-  - Max 3m², max 3m height, at least 2m from highway boundary
-- Class E: Outbuildings, swimming pools, etc.
-  - Max 50% of curtilage, max 2.5m height (within 2m of boundary), otherwise 4m (dual pitch) or 3m
-  - Not forward of principal elevation
-  - In conservation area: max 10m²
-- Class F: Hard surfaces (driveways)
-  - Front garden: must use permeable surface or drain to permeable area
-- Class H: Satellite dishes, antennas
-
-IMPORTANT RESTRICTIONS removing PD rights:
-- Listed buildings: NO permitted development rights at all
-- Conservation areas: Restricted PD rights (no side extensions, no cladding, rear extensions need prior approval)
-- Article 4 Directions: Can remove specific PD rights
-- Flats/maisonettes: Very limited PD rights (Part 1 mostly doesn't apply)
-- Land within AONB, National Park, Broads, World Heritage Site: Restricted
-- Conditions imposed on original planning permission may restrict PD
+Consider:
+- Simple, constrained project (rear extension, basic loft) = PD often makes sense
+- Want to optimize height/width/depth for usable space = planning is better despite the wait
+- Listed building or conservation area = very limited PD options, planning likely needed
+- Uncertain about constraints = tell them to check with council, don't guess
 
 Respond ONLY in this exact JSON format:
 {
   "verdict": "likely_permitted" | "likely_needs_permission" | "unclear",
-  "summary": "1-2 sentence plain English summary of the assessment",
-  "keyPoints": ["point 1", "point 2", ...],
-  "conditions": ["condition 1", "condition 2", ...],
-  "nextSteps": ["step 1", "step 2", "step 3"]
+  "summary": "1-2 sentence honest assessment of the route they should pursue and why",
+  "keyPoints": ["realistic point 1", "realistic point 2", "realistic point 3"],
+  "conditions": ["actual condition affecting their project", ...],
+  "whatWeWontTellYou": "Something architects/consultants won't say (e.g., 'you might not need an architect', 'this extension won't add much value', 'PD is actually the smarter choice here')"
 }
 
-Be helpful but cautious. If in doubt, lean toward "unclear" and explain what additional information would clarify the situation. Never give false confidence.`;
+verdicts:
+- "likely_permitted" = PD is available AND genuinely the best choice for them (not because it's cheap, but because it fits their needs)
+- "likely_needs_permission" = Planning application is the right route — explain why and what it gets them
+- "unclear" = Depends on their priorities — explain the trade-off and what would help them decide
+
+Be brutally honest. If they're overthinking it, tell them. If an architect isn't needed, say so. If PD has hidden downsides, explain them.`;
 
 export async function POST(req: NextRequest) {
   try {
     const body = await req.json();
-    const { projectType, propertyType, address, isListedBuilding, isConservationArea, isArticle4, projectDescription, dimensions } = body;
+    const { projectType, propertyType, isListedBuilding, isConservationArea, isArticle4, projectDescription, dimensions, borough, constraints } = body;
 
-    const userPrompt = `Assess this proposed project for Permitted Development:
+    let constraintContext = '';
+    if (constraints) {
+      constraintContext = `
 
-ADDRESS: ${address}
+ACTUAL PROPERTY CONSTRAINTS (verified from government data):
+- Flood Zone: ${constraints.detected.inFloodZone ? 'YES' : 'No'}
+- Conservation Area: ${constraints.detected.inConservationArea ? 'YES' : 'No'}
+- Article 4 Direction: ${constraints.detected.article4Applies ? 'YES' : 'No'}
+- Listed Buildings Nearby: ${constraints.detected.nearbyListed ? 'YES' : 'No'}`;
+    }
+
+    const userPrompt = `Give honest, impartial advice on which planning route is best for this project. Don't push PD just because it's fast/cheap. Assess what's actually right for THEM.
+
 PROJECT TYPE: ${projectType}
 PROPERTY TYPE: ${propertyType}
 LISTED BUILDING: ${isListedBuilding}
 CONSERVATION AREA: ${isConservationArea}
 ARTICLE 4 DIRECTION: ${isArticle4 || 'Not specified'}
 PROJECT DESCRIPTION: ${projectDescription}
-DIMENSIONS: ${dimensions || 'Not specified'}
+DIMENSIONS: ${dimensions || 'Not specified'}${constraintContext}
+BOROUGH: ${borough || 'Not specified'}
+
+Tell them:
+1. Which route is genuinely best for them (PD, planning, or unclear)
+2. Why that route makes sense — honest trade-offs
+3. Something an architect won't tell them (e.g., overcharging, unnecessary professional, real value question)
+4. Key things they should do next
 
 Provide your assessment as JSON.`;
 
