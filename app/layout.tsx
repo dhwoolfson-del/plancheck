@@ -5,8 +5,8 @@ import './globals.css';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'PlanCheck — Do I Need Planning Permission?',
-  description: 'Expert planning permission assessment for UK homeowners. Find out if your project needs planning permission in minutes.',
+  title: 'PlanCheck — Honest Planning Permission Advice',
+  description: 'Impartial planning advice backed by 1.5M+ real decisions. We tell you what architects won\'t — whether you need permission, what it\'ll really cost, and the pitfalls to avoid. Free instant check.',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

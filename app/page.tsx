@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
+import Link from 'next/link';
 
 const PROJECT_TYPES = [
   { id: 'rear_extension', label: 'Rear Extension', icon: '🏠' },
@@ -163,7 +164,12 @@ export default function Home() {
               </svg>
               <span className="font-bold text-xl">PlanCheck</span>
             </div>
-            <span className="text-sm text-gray-500 hidden md:block">Planning Permission Assessment</span>
+            <div className="flex items-center gap-6">
+              <Link href="/blog" className="text-gray-700 hover:text-green-700 transition font-medium hidden md:block">
+                Blog
+              </Link>
+              <span className="text-sm text-gray-500 hidden md:block">Planning Permission Assessment</span>
+            </div>
           </div>
         </header>
 
