@@ -28,6 +28,7 @@ const PROPERTY_TYPES = [
 type FormData = {
   projectType: string;
   propertyType: string;
+  address: string;
   isListedBuilding: string;
   isConservationArea: string;
   isArticle4: string;
@@ -42,6 +43,7 @@ export default function Home() {
   const [form, setForm] = useState<FormData>({
     projectType: '',
     propertyType: '',
+    address: '',
     isListedBuilding: '',
     isConservationArea: '',
     isArticle4: '',
@@ -218,6 +220,18 @@ export default function Home() {
       <FormShell step={2} totalSteps={3} title="Tell us about your property" onBack={() => setStep(1)}>
         <div className="space-y-6">
           <div>
+            <label className="block text-sm font-medium text-gray-700 mb-3">
+              Full property address (including postcode)
+            </label>
+            <input
+              value={form.address}
+              onChange={(e) => setForm({ ...form, address: e.target.value })}
+              placeholder="e.g. 42 High Street, Anytown, AB12 3CD"
+              className="w-full p-3 md:p-4 border rounded-xl text-sm md:text-base focus:ring-2 focus:ring-brand-500 focus:border-brand-500 min-h-12"
+            />
+          </div>
+
+          <div>
             <label className="block text-sm font-medium text-gray-700 mb-3">Property type</label>
             <div className="grid grid-cols-2 gap-2 md:gap-3">
               {PROPERTY_TYPES.map((pt) => (
@@ -255,7 +269,7 @@ export default function Home() {
 
           <button
             onClick={() => setStep(3)}
-            disabled={!form.propertyType || !form.isListedBuilding || !form.isConservationArea}
+            disabled={!form.address || !form.propertyType || !form.isListedBuilding || !form.isConservationArea}
             className="w-full bg-brand-600 hover:bg-brand-700 active:bg-brand-800 disabled:bg-gray-300 text-white py-3 md:py-4 rounded-xl font-semibold transition-colors min-h-12"
           >
             Continue

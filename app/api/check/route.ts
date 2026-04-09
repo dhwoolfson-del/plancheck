@@ -75,10 +75,11 @@ Be helpful but cautious. If in doubt, lean toward "unclear" and explain what add
 export async function POST(req: NextRequest) {
   try {
     const body = await req.json();
-    const { projectType, propertyType, isListedBuilding, isConservationArea, isArticle4, projectDescription, dimensions } = body;
+    const { projectType, propertyType, address, isListedBuilding, isConservationArea, isArticle4, projectDescription, dimensions } = body;
 
     const userPrompt = `Assess this proposed project for Permitted Development:
 
+ADDRESS: ${address}
 PROJECT TYPE: ${projectType}
 PROPERTY TYPE: ${propertyType}
 LISTED BUILDING: ${isListedBuilding}

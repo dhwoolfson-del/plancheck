@@ -117,7 +117,21 @@ function SuccessContent() {
         <div className="bg-white rounded-2xl p-4 md:p-8 border">
           <h1 className="text-xl md:text-2xl font-bold mb-1">{report.title || 'Planning Permission Assessment Report'}</h1>
           <p className="text-gray-500 text-xs md:text-sm">Generated {report.date || new Date().toISOString().split('T')[0]}</p>
+          {report.address && <p className="text-gray-600 text-sm md:text-base mt-3 font-medium">{report.address}</p>}
         </div>
+
+        {/* Map */}
+        {report.lat && report.lng && (
+          <div className="bg-white rounded-2xl p-4 md:p-6 border overflow-hidden">
+            <h2 className="font-bold text-base md:text-lg mb-4">Location</h2>
+            <img
+              src={`https://staticmap.openstreetmap.de/staticmap.php?center=${report.lat},${report.lng}&zoom=16&size=600x300&maptype=mapnik`}
+              alt="Property location map"
+              className="w-full rounded-lg"
+            />
+            {report.address && <p className="text-gray-600 text-xs md:text-sm mt-3">{report.address}</p>}
+          </div>
+        )}
 
         {/* Verdict */}
         <div className={`rounded-2xl p-4 md:p-6 border-2 ${verdictColors[report.verdict] || verdictColors.unclear}`}>
@@ -132,16 +146,11 @@ function SuccessContent() {
           <p className="text-base md:text-lg">{report.verdictSummary}</p>
         </div>
 
-        {/* Applicable GPDO */}
-        {report.applicableGPDO && (
+        {/* Legislation Section */}
+        {report.legislationSection && (
           <div className="bg-white rounded-2xl p-4 md:p-6 border">
             <h2 className="font-bold text-base md:text-lg mb-4">Applicable Legislation</h2>
-            <div className="bg-gray-50 rounded-xl p-4 space-y-2 text-sm md:text-base">
-              <p><span className="font-semibold">Schedule:</span> {report.applicableGPDO.schedule}</p>
-              <p><span className="font-semibold">Part:</span> {report.applicableGPDO.part}</p>
-              <p><span className="font-semibold">Class:</span> {report.applicableGPDO.class}</p>
-              <p className="text-gray-600">{report.applicableGPDO.description}</p>
-            </div>
+            <p className="text-gray-700 text-sm md:text-base leading-relaxed">{report.legislationSection}</p>
           </div>
         )}
 
@@ -178,18 +187,11 @@ function SuccessContent() {
           </div>
         )}
 
-        {/* Conditions */}
-        {report.conditions?.length > 0 && (
+        {/* Conditions Section */}
+        {report.conditionsSection && (
           <div className="bg-white rounded-2xl p-4 md:p-6 border">
             <h2 className="font-bold text-base md:text-lg mb-4">Conditions</h2>
-            <div className="space-y-4">
-              {report.conditions.map((cond: any, i: number) => (
-                <div key={i} className="border-l-4 border-brand-200 pl-3 md:pl-4">
-                  <p className="font-medium text-sm md:text-base">{cond.condition}</p>
-                  <p className="text-gray-600 text-xs md:text-sm mt-1">{cond.detail}</p>
-                </div>
-              ))}
-            </div>
+            <p className="text-gray-700 text-sm md:text-base leading-relaxed">{report.conditionsSection}</p>
           </div>
         )}
 
@@ -203,42 +205,19 @@ function SuccessContent() {
           </div>
         )}
 
-        {/* Risks */}
-        {report.risks?.length > 0 && (
+        {/* Risks Section */}
+        {report.risksSection && (
           <div className="bg-white rounded-2xl p-4 md:p-6 border">
             <h2 className="font-bold text-base md:text-lg mb-4">Risks & Grey Areas</h2>
-            <ul className="space-y-2">
-              {report.risks.map((risk: string, i: number) => (
-                <li key={i} className="flex gap-2 text-gray-700 text-sm md:text-base">
-                  <span className="text-red-400 mt-0.5 flex-shrink-0">⚠</span>
-                  <span>{risk}</span>
-                </li>
-              ))}
-            </ul>
+            <p className="text-gray-700 text-sm md:text-base leading-relaxed">{report.risksSection}</p>
           </div>
         )}
 
-        {/* Next Steps */}
-        {report.nextSteps?.length > 0 && (
+        {/* Next Steps Section */}
+        {report.nextStepsSection && (
           <div className="bg-white rounded-2xl p-4 md:p-6 border">
             <h2 className="font-bold text-base md:text-lg mb-4">Recommended Next Steps</h2>
-            <div className="space-y-4">
-              {report.nextSteps.map((step: any, i: number) => (
-                <div key={i} className="flex gap-3 md:gap-4">
-                  <div className={`w-6 h-6 md:w-8 md:h-8 rounded-full flex items-center justify-center text-xs md:text-sm font-bold flex-shrink-0 ${
-                    step.priority === 'high' ? 'bg-red-100 text-red-700' :
-                    step.priority === 'medium' ? 'bg-amber-100 text-amber-700' :
-                    'bg-green-100 text-green-700'
-                  }`}>
-                    {i + 1}
-                  </div>
-                  <div>
-                    <p className="font-medium text-sm md:text-base">{step.step}</p>
-                    <p className="text-gray-600 text-xs md:text-sm">{step.detail}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
+            <p className="text-gray-700 text-sm md:text-base leading-relaxed">{report.nextStepsSection}</p>
           </div>
         )}
 

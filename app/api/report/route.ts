@@ -41,14 +41,12 @@ Produce a comprehensive, professional report in this exact JSON format:
 {
   "title": "Planning Permission Assessment Report",
   "date": "YYYY-MM-DD",
+  "address": "The submitted address",
+  "lat": 51.5074,
+  "lng": -0.1278,
   "verdict": "likely_permitted" | "likely_needs_permission" | "unclear",
   "verdictSummary": "2-3 sentence executive summary",
-  "applicableGPDO": {
-    "schedule": "Schedule number",
-    "part": "Part number and title",
-    "class": "Class letter and title",
-    "description": "What this class permits"
-  },
+  "legislationSection": "A flowing paragraph (2-4 sentences) explaining which GPDO provisions apply, referencing the specific Schedule, Part, and Class. Written as professional prose that reads naturally, not a list.",
   "permittedLimits": [
     {
       "parameter": "e.g. Maximum depth from rear wall",
@@ -57,34 +55,34 @@ Produce a comprehensive, professional report in this exact JSON format:
       "status": "within_limits" | "exceeds" | "unknown"
     }
   ],
-  "conditions": [
-    {
-      "condition": "Description of condition",
-      "detail": "Specific GPDO reference and what it means in practice",
-      "applies": true
-    }
-  ],
-  "restrictions": [
-    "Any restrictions that apply due to property designation or type"
-  ],
+  "conditionsSection": "A flowing paragraph (2-4 sentences) explaining all relevant conditions. Written as connected professional prose that reads naturally, not as bullet points or numbered lists.",
   "priorApproval": {
     "required": true | false,
-    "details": "What prior approval involves if required"
+    "details": "A flowing paragraph explaining what prior approval involves if required"
   },
-  "risks": [
-    "Potential risks or grey areas to be aware of"
-  ],
-  "nextSteps": [
-    {
-      "step": "What to do",
-      "detail": "How to do it",
-      "priority": "high" | "medium" | "low"
-    }
-  ],
+  "risksSection": "A flowing paragraph (2-4 sentences) discussing risks and grey areas in context. Write as connected prose, not bullet points.",
+  "nextStepsSection": "A flowing paragraph (2-4 sentences) advising what the homeowner should do next, in order of priority. Write as connected prose with clear priorities, not as a numbered list.",
   "disclaimer": "Standard disclaimer text"
 }
 
-Be thorough, accurate, and reference specific GPDO provisions. This is a paid report — it must provide genuine value beyond the free assessment.`;
+CRITICAL INSTRUCTION: Write each section (legislationSection, conditionsSection, risksSection, nextStepsSection) as flowing professional prose — as you would find in a consulting report. Never use bullet points or numbered lists in these sections. Each section should be 2-4 sentences minimum that read naturally as connected paragraphs. Be thorough, accurate, and reference specific GPDO provisions. This is a paid report — it must provide genuine value beyond the free assessment.`;
+
+async function geocodeAddress(address: string): Promise<{ lat: number; lng: number } | null> {
+  try {
+    const encodedAddress = encodeURIComponent(address);
+    const res = await fetch(
+      `https://nominatim.openstreetmap.org/search?q=${encodedAddress}&format=json&limit=1`,
+      { headers: { 'User-Agent': 'PlanCheck/1.0' } }
+    );
+    const data = await res.json();
+    if (data && data.length > 0) {
+      return { lat: parseFloat(data[0].lat), lng: parseFloat(data[0].lon) };
+    }
+  } catch (error) {
+    console.error('Geocoding error:', error);
+  }
+  return null;
+}
 
 export async function POST(req: NextRequest) {
   try {
@@ -97,10 +95,14 @@ export async function POST(req: NextRequest) {
     }
 
     const formData = JSON.parse(session.metadata?.formData || '{}');
-    const { projectType, propertyType, isListedBuilding, isConservationArea, isArticle4, projectDescription, dimensions } = formData;
+    const { projectType, propertyType, address, isListedBuilding, isConservationArea, isArticle4, projectDescription, dimensions } = formData;
+
+    // Geocode the address
+    const coords = await geocodeAddress(address);
 
     const userPrompt = `Produce a detailed planning permission assessment report for this project:
 
+ADDRESS: ${address}
 PROJECT TYPE: ${projectType}
 PROPERTY TYPE: ${propertyType}
 LISTED BUILDING: ${isListedBuilding}
@@ -109,7 +111,7 @@ ARTICLE 4 DIRECTION: ${isArticle4 || 'Not specified'}
 PROJECT DESCRIPTION: ${projectDescription}
 DIMENSIONS: ${dimensions || 'Not specified'}
 
-Provide the full detailed report as JSON.`;
+Provide the full detailed report as JSON. Remember to write legislation, conditions, risks, and next steps sections as flowing professional prose, not lists.`;
 
     const text = await callLLM(DETAILED_SYSTEM_PROMPT, userPrompt);
 
@@ -119,6 +121,14 @@ Provide the full detailed report as JSON.`;
     }
 
     const report = JSON.parse(jsonMatch[0]);
+
+    // Add address and coordinates to report
+    report.address = address;
+    if (coords) {
+      report.lat = coords.lat;
+      report.lng = coords.lng;
+    }
+
     return NextResponse.json(report);
   } catch (error: any) {
     console.error('Report error:', error);
