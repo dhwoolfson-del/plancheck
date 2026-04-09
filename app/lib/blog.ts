@@ -7,6 +7,7 @@ export interface BlogPost {
   description: string;
   date: string;
   tags: string[];
+  heroImage?: string;
   content: string;
 }
 
@@ -55,6 +56,7 @@ export function getAllBlogPosts(): BlogPost[] {
       description: metadata.description || '',
       date: metadata.date || '',
       tags: metadata.tags || [],
+      heroImage: metadata.heroImage,
       content: body,
     };
   });
@@ -79,6 +81,7 @@ export function getBlogPost(slug: string): BlogPost | null {
     description: metadata.description || '',
     date: metadata.date || '',
     tags: metadata.tags || [],
+    heroImage: metadata.heroImage,
     content: body,
   };
 }

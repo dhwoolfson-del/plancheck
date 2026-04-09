@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import Image from 'next/image';
 import { getAllBlogPosts, getBlogPost } from '../../lib/blog';
 import { MarkdownContent } from '../../components/MarkdownContent';
 
@@ -114,6 +115,21 @@ export default function BlogPost({ params }: Props) {
           </div>
         </article>
       </section>
+
+      {/* Hero Image */}
+      {post.heroImage && (
+        <div className="max-w-3xl mx-auto px-4 py-8">
+          <div className="relative h-96 w-full rounded-lg overflow-hidden">
+            <Image
+              src={post.heroImage}
+              alt={post.title}
+              fill
+              className="object-cover"
+              priority
+            />
+          </div>
+        </div>
+      )}
 
       {/* Article Content */}
       <article className="max-w-3xl mx-auto px-4 py-12">

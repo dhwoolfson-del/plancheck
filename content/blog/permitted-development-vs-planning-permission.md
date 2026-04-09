@@ -1,13 +1,14 @@
 ---
 title: "Permitted Development vs Planning Permission: Which Route Is Better?"
-description: Honest comparison of permitted development and planning permission—trade-offs, costs, timelines, and when each route makes sense.
+description: Honest comparison of permitted development and planning permission - trade-offs, costs, timelines, and when each route makes sense.
 date: 2026-04-08
 tags: [permitted development, planning permission, comparison]
+heroImage: /images/blog/permitted-development-vs-planning-permission.jpg
 ---
 
 When you're planning a home improvement, the first question is often: "Do I need planning permission?" The second question should be: "If I don't need it, is that actually the better route?"
 
-Permitted development can seem like a blessing—build faster, cheaper, without the council's approval. But there are real trade-offs that deserve a closer look.
+Permitted development can seem like a blessing - build faster, cheaper, without the council's approval. But there are real trade-offs that deserve a closer look.
 
 ## What's the Difference?
 
@@ -40,16 +41,16 @@ You don't have to publish your plans publicly. With planning applications, your 
 ## The Case for Planning Permission
 
 ### Design Freedom
-PD has strict rules: rear extensions are limited to 4m deep (3m for semi-detached), roofs must match existing angles, windows go in certain places. These aren't suggestions—they're hard limits.
+PD has strict rules: rear extensions are limited to 4m deep (3m for semi-detached), roofs must match existing angles, windows go in certain places. These aren't suggestions - they're hard limits.
 
-Planning permission has no such limits. You can propose a 6m extension, a bold modern design with unusual materials, or something that breaks PD rules entirely. The council assesses on planning policy—not arbitrary size limits.
+Planning permission has no such limits. You can propose a 6m extension, a bold modern design with unusual materials, or something that breaks PD rules entirely. The council assesses on planning policy - not arbitrary size limits.
 
 If your vision doesn't fit PD constraints, planning permission is the only option.
 
 ### Future Resale Value
 This is where it gets interesting. A planning-approved extension is transparently legitimate. A buyer's solicitor sees the planning file, knows the design was publicly assessed, and there's zero ambiguity.
 
-PD projects are safe *if done properly*. But PD doesn't create a paper trail. If you did a PD extension 10 years ago and it's now slightly non-compliant (e.g., the roof materials have faded, or Building Regulations were updated), a surveyor might flag it as "unauthorised work." This doesn't mean you've broken the law—it means there's no clear documentation.
+PD projects are safe *if done properly*. But PD doesn't create a paper trail. If you did a PD extension 10 years ago and it's now slightly non-compliant (e.g., the roof materials have faded, or Building Regulations were updated), a surveyor might flag it as "unauthorised work." This doesn't mean you've broken the law - it means there's no clear documentation.
 
 When selling, a surveyor's concern about "unauthorised PD extension" can weaken your negotiating position, even if the work is legal.
 
@@ -59,14 +60,14 @@ Say you do a PD rear extension now. Five years later, you want to add a side ext
 With planning permission, you can modify or expand a design more easily because it's already subject to planning policy rather than PD rules.
 
 ### Conservation Areas and Listed Buildings
-In conservation areas, many PD rights are removed. You often need planning permission anyway. In this case, there's no trade-off—permission is the only option.
+In conservation areas, many PD rights are removed. You often need planning permission anyway. In this case, there's no trade-off - permission is the only option.
 
 ## The Hidden Costs of Permitted Development
 
 ### Design Constraints
 You might be paying less in fees, but you're constrained to a generic box design. If you wanted large windows or a sloped roof, that's not PD-compliant. Your architect has to redesign around the rules.
 
-This cost isn't in fees—it's in compromise. You get a cheaper, blander extension.
+This cost isn't in fees - it's in compromise. You get a cheaper, blander extension.
 
 ### Disputes with Neighbours
 PD doesn't mean your neighbour can't complain. If they believe the work breaches PD rules (e.g., it's too deep, or the materials aren't matching), they can lodge a complaint with the council within four years.
@@ -90,7 +91,7 @@ As mentioned, a PD extension without clear Building Regulations sign-off (or a n
 - If approved, Building Regulations: 4-6 weeks (in parallel)
 - **Total pre-start time: 12-18 weeks**
 
-Planning takes longer, but you're not paying architect fees during council assessment—that's done upfront.
+Planning takes longer, but you're not paying architect fees during council assessment - that's done upfront.
 
 ## Cost Comparison (Rear Extension Example)
 
@@ -122,7 +123,7 @@ The difference is real, but only if you don't need an architect anyway. If you'r
 - You're in a conservation area or listed building (you may need it anyway)
 - You want absolute clarity for future resale
 - You have time and the extra cost is acceptable
-- Your neighbours might object—it's better to get it resolved during the application rather than after
+- Your neighbours might object - it's better to get it resolved during the application rather than after
 
 ### The Middle Ground:
 Many people do both. They design to PD compliance (saving on design complexity), get Building Regulations approval, but also submit a planning application to get full transparency and avoid future ambiguity. This costs the extra application fee (£200-500) but buys complete legal certainty.
@@ -131,7 +132,7 @@ Many people do both. They design to PD compliance (saving on design complexity),
 
 Whether you choose PD or planning permission, **you need Building Regulations approval.** This is where the actual safety checks happen. Don't skip it.
 
-The choice between PD and planning permission is about paperwork, design constraints, and future resale clarity. The choice to get Building Regulations approval is not optional—it's the law.
+The choice between PD and planning permission is about paperwork, design constraints, and future resale clarity. The choice to get Building Regulations approval is not optional - it's the law.
 
 ---
 

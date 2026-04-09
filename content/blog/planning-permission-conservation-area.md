@@ -3,21 +3,22 @@ title: Planning Permission in Conservation Areas: What You Need to Know
 description: Conservation area planning rules, what's restricted, what still counts as permitted development, and how to get approval.
 date: 2026-04-13
 tags: [conservation area, planning permission, heritage protection]
+heroImage: /images/blog/planning-permission-conservation-area.jpg
 ---
 
-If your property is in a conservation area, planning gets stricter. Not impossible—stricter.
+If your property is in a conservation area, planning gets stricter. Not impossible - stricter.
 
-Conservation areas are designated to protect the historic character of neighborhoods. That's good for property values and community character. It's less good if you want to add a rear extension or cut down a tree.
+Conservation areas are designated to protect the historic character of neighbourhoods. That's good for property values and community character. It's less good if you want to add a rear extension or cut down a tree.
 
 Here's exactly what's different about conservation areas, and what it means for your project.
 
 ## What Is a Conservation Area?
 
-A conservation area is a designated neighborhood or district chosen by the local planning authority because it has special historic or architectural interest. The entire character of the area is worth protecting—not just individual buildings.
+A conservation area is a designated neighbourhood or district chosen by the local planning authority because it has special historic or architectural interest. The entire character of the area is worth protecting - not just individual buildings.
 
 Common conservation areas include:
 - Historic market towns
-- Georgian or Victorian neighborhoods
+- Georgian or Victorian neighbourhoods
 - Areas around listed buildings
 - Riverside or historic waterfronts
 - Special character suburbs with period housing
@@ -53,11 +54,11 @@ Even if you get permission, the approval process is stricter. You must show how 
 This means:
 - **Brick and stone, not plastic cladding** – If the area is Victorian brick, your extension should be brick
 - **Roof pitch and tiles must match** – Slate roofs stay slate; clay tiles stay clay
-- **Windows must be traditional style** – Aluminum framed modern windows are often rejected; timber sash or painted wood preferred
-- **Colors must be in keeping** – Bright colors or modern finishes are usually refused
-- **Height and massing respect existing buildings** – Your extension shouldn't tower over neighbors
+- **Windows must be traditional style** – Aluminium framed modern windows are often rejected; timber sash or painted wood preferred
+- **Colours must be in keeping** – Bright colours or modern finishes are usually refused
+- **Height and massing respect existing buildings** – Your extension shouldn't tower over neighbours
 
-The council doesn't have to say "no" to non-matching materials—but they will if the area is historic and your scheme stands out.
+The council doesn't have to say "no" to non-matching materials - but they will if the area is historic and your scheme stands out.
 
 ### Rule 3: Trees Are Protected
 
@@ -66,7 +67,7 @@ Conservation areas have automatic **Tree Preservation Order (TPO) protection**. 
 This applies to:
 - Any tree over 7.5cm diameter
 - Trees in your garden
-- Trees on neighboring land (if they overhang your property)
+- Trees on neighbouring land (if they overhang your property)
 
 You must give 6 weeks' written notice before felling or significant pruning. The council can prevent it if they think the tree is important to the character of the area.
 
@@ -106,7 +107,7 @@ Most councils reply within 1–2 weeks.
 In addition to standard planning drawings, you'll need a **Heritage Statement** or **Design Statement** explaining:
 - How your proposal respects the area's character
 - Why the materials and design are appropriate
-- How the building will sit in relation to neighbors and the street scene
+- How the building will sit in relation to neighbours and the street scene
 - Precedents from the area (examples of similar buildings with similar features)
 
 This is where an architect familiar with your conservation area is worth paying for. They know which schemes get approved.
@@ -115,7 +116,7 @@ This is where an architect familiar with your conservation area is worth paying 
 
 You submit as normal, but the assessment period will likely be the full 8 weeks (rather than faster approval). The planning committee may review it rather than approval under delegated powers.
 
-**Expect objections from neighbors** – Conservation area applications often attract public comment because people care about character.
+**Expect objections from neighbours** – Conservation area applications often attract public comment because people care about character.
 
 ### Step 4: Discharge of Conditions
 
@@ -129,9 +130,9 @@ Expect 2–4 weeks for condition discharge.
 
 ## Common Conservation Area Mistakes
 
-### Mistake 1: "My neighbor did it without permission, so I can too"
+### Mistake 1: "My neighbour did it without permission, so I can too"
 
-Your neighbor may have done work that needed permission but wasn't enforced. That doesn't make it legal or safe for you. Building enforcement is complaint-driven; someone might report your work and you'll be asked to undo it.
+Your neighbour may have done work that needed permission but wasn't enforced. That doesn't make it legal or safe for you. Building enforcement is complaint-driven; someone might report your work and you'll be asked to undo it.
 
 ### Mistake 2: "It's on the back, so it doesn't affect the conservation area"
 
@@ -139,18 +140,18 @@ The back isn't invisible. Conservation areas protect overall character. If the r
 
 ### Mistake 3: "I'll just use cheap materials and see if anyone notices"
 
-The council sees all submitted drawings. Using unapproved materials during construction isn't a shortcut—it's an enforcement risk. If someone complains, you'll be forced to replace the materials.
+The council sees all submitted drawings. Using unapproved materials during construction isn't a shortcut - it's an enforcement risk. If someone complains, you'll be forced to replace the materials.
 
 ### Mistake 4: Cutting trees without permission
 
-This is taken seriously. Unauthorized tree felling in a conservation area can result in fines up to £20,000. Always ask first.
+This is taken seriously. Unauthorised tree felling in a conservation area can result in fines up to £20,000. Always ask first.
 
 ## Cost and Timeline Impact
 
 Because conservation areas require planning permission where normal areas might allow permitted development:
 
 - **Extra cost:** +£500–1,500 (more detailed drawings, heritage statement, longer architect/planner time)
-- **Extra time:** +4–8 weeks (full 8-week decision period, possible committee review, neighbor objections)
+- **Extra time:** +4–8 weeks (full 8-week decision period, possible committee review, neighbour objections)
 
 ## Real-World Example: Rear Extension in a Conservation Area
 

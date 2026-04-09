@@ -63,9 +63,9 @@ export default function ResultPage() {
   if (!result) return null;
 
   const verdictConfig = {
-    likely_permitted: { color: 'green', bg: 'bg-green-50', border: 'border-green-200', text: 'text-green-800', icon: '✅', label: 'Likely Permitted Development' },
-    likely_needs_permission: { color: 'red', bg: 'bg-red-50', border: 'border-red-200', text: 'text-red-800', icon: '⚠️', label: 'Likely Needs Planning Permission' },
-    unclear: { color: 'amber', bg: 'bg-amber-50', border: 'border-amber-200', text: 'text-amber-800', icon: '❓', label: 'Further Investigation Needed' },
+    likely_permitted: { color: 'green', bg: 'bg-green-50', border: 'border-green-200', text: 'text-green-800', label: 'Likely Permitted Development' },
+    likely_needs_permission: { color: 'red', bg: 'bg-red-50', border: 'border-red-200', text: 'text-red-800', label: 'Likely Needs Planning Permission' },
+    unclear: { color: 'amber', bg: 'bg-amber-50', border: 'border-amber-200', text: 'text-amber-800', label: 'Further Investigation Needed' },
   };
 
   const v = verdictConfig[result.verdict] || verdictConfig.unclear;
@@ -86,7 +86,6 @@ export default function ResultPage() {
         {/* Verdict */}
         <div className={`${v.bg} ${v.border} border-2 rounded-2xl p-6`}>
           <div className="flex items-center gap-3 mb-3">
-            <span className="text-3xl">{v.icon}</span>
             <h1 className={`text-2xl font-bold ${v.text}`}>{v.label}</h1>
           </div>
           <p className="text-gray-700 text-lg">{result.summary}</p>

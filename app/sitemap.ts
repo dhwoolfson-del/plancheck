@@ -22,6 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [
     { url: baseUrl, lastModified: new Date(), changeFrequency: 'weekly', priority: 1.0 },
     { url: `${baseUrl}/blog`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${baseUrl}/planning-permission`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.9 },
     { url: `${baseUrl}/result`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.6 },
     { url: `${baseUrl}/success`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.3 },
   ];
@@ -33,6 +34,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
+  const boroughIndexPages: MetadataRoute.Sitemap = boroughSlugs.map((borough) => ({
+    url: `${baseUrl}/planning-permission/${borough}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly' as const,
+    priority: 0.85,
+  }));
+
   const boroughPages: MetadataRoute.Sitemap = boroughSlugs.flatMap((borough) =>
     projectTypeSlugs.map((projectType) => ({
       url: `${baseUrl}/${borough}/${projectType}`,
@@ -42,5 +50,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }))
   );
 
-  return [...staticPages, ...blogPosts, ...boroughPages];
+  return [...staticPages, ...blogPosts, ...boroughIndexPages, ...boroughPages];
 }

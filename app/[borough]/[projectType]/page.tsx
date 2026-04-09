@@ -278,14 +278,29 @@ export default async function DynamicLandingPage({
         {/* Hero */}
         <section className="bg-gradient-to-b from-brand-50 to-white py-16 px-4">
           <div className="max-w-3xl mx-auto">
-            <div className="mb-6">
-              <Link
-                href="/"
-                className="text-sm text-brand-600 hover:text-brand-700 font-medium"
-              >
-                ← Back to Home
-              </Link>
-            </div>
+            <nav className="mb-6 text-sm">
+              <ol className="flex items-center space-x-2 text-gray-600">
+                <li>
+                  <Link href="/" className="text-brand-600 hover:text-brand-700 font-medium">
+                    Home
+                  </Link>
+                </li>
+                <li className="text-gray-400">/</li>
+                <li>
+                  <Link href="/planning-permission" className="text-brand-600 hover:text-brand-700 font-medium">
+                    Planning Permission
+                  </Link>
+                </li>
+                <li className="text-gray-400">/</li>
+                <li>
+                  <Link href={`/planning-permission/${boroughSlug}`} className="text-brand-600 hover:text-brand-700 font-medium">
+                    {boroughDisplay}
+                  </Link>
+                </li>
+                <li className="text-gray-400">/</li>
+                <li className="text-gray-900 font-semibold">{projectTypeDisplay}</li>
+              </ol>
+            </nav>
             <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
               Do I Need Planning Permission for a {projectTypeDisplay} in {boroughDisplay}?
             </h1>
@@ -324,40 +339,28 @@ export default async function DynamicLandingPage({
               <div className="bg-white rounded-lg border p-6">
                 <h3 className="font-semibold text-lg mb-4">{boroughDisplay} Constraints</h3>
                 <div className="grid md:grid-cols-2 gap-4 text-sm">
-                  <div className="flex items-center gap-2">
-                    <span className="text-2xl">🏛️</span>
-                    <div>
-                      <div className="text-gray-500">Conservation Areas</div>
-                      <div className="font-semibold text-lg">
-                        {constraintSummary.conservationAreaCount}
-                      </div>
+                  <div className="border-l-4 border-brand-600 pl-3">
+                    <div className="text-gray-500">Conservation Areas</div>
+                    <div className="font-semibold text-lg">
+                      {constraintSummary.conservationAreaCount}
                     </div>
                   </div>
-                  <div className="flex items-center gap-2">
-                    <span className="text-2xl">📋</span>
-                    <div>
-                      <div className="text-gray-500">Article 4 Directions</div>
-                      <div className="font-semibold text-lg">
-                        {constraintSummary.article4DirectionCount}
-                      </div>
+                  <div className="border-l-4 border-amber-600 pl-3">
+                    <div className="text-gray-500">Article 4 Directions</div>
+                    <div className="font-semibold text-lg">
+                      {constraintSummary.article4DirectionCount}
                     </div>
                   </div>
-                  <div className="flex items-center gap-2">
-                    <span className="text-2xl">🏰</span>
-                    <div>
-                      <div className="text-gray-500">Listed Buildings</div>
-                      <div className="font-semibold text-lg">
-                        {constraintSummary.listedBuildingCount}
-                      </div>
+                  <div className="border-l-4 border-blue-600 pl-3">
+                    <div className="text-gray-500">Listed Buildings</div>
+                    <div className="font-semibold text-lg">
+                      {constraintSummary.listedBuildingCount}
                     </div>
                   </div>
-                  <div className="flex items-center gap-2">
-                    <span className="text-2xl">💧</span>
-                    <div>
-                      <div className="text-gray-500">Flood Risk Areas</div>
-                      <div className="font-semibold text-lg">
-                        {constraintSummary.floodZoneCount > 0 ? 'Yes' : 'None'}
-                      </div>
+                  <div className="border-l-4 border-cyan-600 pl-3">
+                    <div className="text-gray-500">Flood Risk Areas</div>
+                    <div className="font-semibold text-lg">
+                      {constraintSummary.floodZoneCount > 0 ? 'Yes' : 'None'}
                     </div>
                   </div>
                 </div>

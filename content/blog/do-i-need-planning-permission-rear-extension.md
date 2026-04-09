@@ -3,11 +3,12 @@ title: Do I Need Planning Permission for a Rear Extension?
 description: Understand when rear extensions need planning permission, permitted development limits, Article 4 directions, and conservation area rules.
 date: 2026-04-05
 tags: [rear extension, planning permission, permitted development]
+heroImage: /images/blog/do-i-need-planning-permission-rear-extension.jpg
 ---
 
 A rear extension is one of the most popular home improvements and usually one of the safest bets for avoiding planning permission. But "usually" isn't "always."
 
-Here's exactly when you need planning permission for a rear extension—and when you don't.
+Here's exactly when you need planning permission for a rear extension - and when you don't.
 
 ## The General Rule: Most Rear Extensions Are Permitted Development
 
@@ -141,9 +142,9 @@ This is separate from planning permission and Building Regulations. It's a legal
 ## The Practical Path for a Rear Extension
 
 1. **Measure your extension against PD criteria** (4m depth, matching roof, matching materials, not visible from street if conservation area)
-2. **Check if your property is listed or in a conservation area** — search your council's website (5 minutes)
-3. **Search for Article 4 Direction** — same council website
-4. **Ask your council directly** — email a photo and description to planning@yourcouncil.gov.uk and ask "Does this need planning permission?"
+2. **Check if your property is listed or in a conservation area**  -  search your council's website (5 minutes)
+3. **Search for Article 4 Direction**  -  same council website
+4. **Ask your council directly**  -  email a photo and description to planning@yourcouncil.gov.uk and ask "Does this need planning permission?"
 5. **If PD applies:** Only Building Regulations approval needed (submit via council or Approved Inspector)
 6. **If permission needed:** Hire an architect, apply to the council (12-16 weeks typical)
 

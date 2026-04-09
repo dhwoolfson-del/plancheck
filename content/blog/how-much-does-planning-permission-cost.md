@@ -1,8 +1,9 @@
 ---
 title: How Much Does a Planning Application Cost in 2026?
-description: Complete breakdown of planning permission costs—application fees, professional fees, timescales, and what affects pricing.
+description: Complete breakdown of planning permission costs - application fees, professional fees, timescales, and what affects pricing.
 date: 2026-04-07
 tags: [planning permission, costs, fees]
+heroImage: /images/blog/how-much-does-planning-permission-cost.jpg
 ---
 
 Planning permission doesn't cost what you think it costs.
@@ -76,7 +77,7 @@ If you hire a planning agent to manage the application (submit, liaise with coun
 | Standard application with liaison | £1,000-2,500 |
 | Complex application with amendments | £2,500-5,000 |
 
-Most homeowners don't need an agent if they're working with an architect—the architect typically handles the submission and council correspondence.
+Most homeowners don't need an agent if they're working with an architect - the architect typically handles the submission and council correspondence.
 
 You'd hire an agent if:
 - You're submitting your own design and need professional advice
@@ -143,7 +144,7 @@ If your project qualifies for permitted development, you save the entire plannin
 Use PlanCheck to see if you're eligible before spending on architect drawings.
 
 ### 2. Use a Competent Architect
-A good architect designs to PD compliance initially, then optimizes for planning if needed. Poor design means more amendments and delays.
+A good architect designs to PD compliance initially, then optimises for planning if needed. Poor design means more amendments and delays.
 
 It's worth paying a bit more upfront for experience.
 
@@ -160,7 +161,7 @@ Many architects charge extra for these "extras" when they could be done by you.
 ### 5. Avoid Unnecessary Surveys
 Don't pay for tree surveys, flood risk assessments, or specialist reports unless the council specifically asks for them during pre-application.
 
-Some agents recommend these proactively "to be safe"—but they add cost without necessarily adding permission likelihood.
+Some agents recommend these proactively "to be safe" - but they add cost without necessarily adding permission likelihood.
 
 ## Typical Total Cost Range
 
@@ -172,7 +173,7 @@ For a straightforward householder project (small extension, alteration):
 | Standard extension with party wall | £3,500-5,000 |
 | Complex project or multiple changes | £5,000-8,000 |
 
-This is **before construction costs**—which are an entirely separate category.
+This is **before construction costs** - which are an entirely separate category.
 
 ## What's Missing from This Picture?
 

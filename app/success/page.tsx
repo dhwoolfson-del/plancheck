@@ -116,9 +116,9 @@ function SuccessContent() {
   };
 
   const verdictIcons: Record<string, string> = {
-    likely_permitted: '✅',
-    likely_needs_permission: '📋',
-    unclear: '💭',
+    likely_permitted: '',
+    likely_needs_permission: '',
+    unclear: '',
   };
 
   const routeColors: Record<string, string> = {
@@ -130,11 +130,11 @@ function SuccessContent() {
   };
 
   const routeIcons: Record<string, string> = {
-    permitted_development: '⚡',
-    householder_planning: '📋',
-    full_planning: '🏗️',
-    listed_building_consent: '🏛️',
-    combination: '✨',
+    permitted_development: '',
+    householder_planning: '',
+    full_planning: '',
+    listed_building_consent: '',
+    combination: '',
   };
 
   const routeNames: Record<string, string> = {
@@ -226,7 +226,6 @@ function SuccessContent() {
         {report.recommendedRoute && (
           <div className={`rounded-2xl p-6 border-2 ${routeColors[report.recommendedRoute] || routeColors.householder_planning}`}>
             <div className="flex items-center gap-3 mb-3">
-              <span className="text-3xl">{routeIcons[report.recommendedRoute] || '📋'}</span>
               <h2 className="text-2xl font-bold">
                 {routeNames[report.recommendedRoute] || 'Planning Route Assessment'}
               </h2>

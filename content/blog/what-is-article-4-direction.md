@@ -3,6 +3,7 @@ title: What Is an Article 4 Direction and How Does It Affect You?
 description: Learn what Article 4 directions are, how to check if your property is affected, and what it means for your development rights.
 date: 2026-04-10
 tags: [Article 4 direction, planning permission, permitted development]
+heroImage: /images/blog/what-is-article-4-direction.jpg
 ---
 
 If you've been researching planning permission for your property, you may have come across the phrase "Article 4 Direction." It's one of those planning terms that sounds official but often leaves homeowners confused about what it actually means and whether it affects them.
@@ -25,9 +26,9 @@ Councils use Article 4s to protect specific areas where permitted development ha
 - **Areas with flooding risk** – Preventing extensions that could worsen drainage or flood risk
 - **Green spaces or countryside** – Limiting sprawl into sensitive areas
 - **Areas near listed buildings** – Protecting the setting of historic structures
-- **Specific neighborhoods** – Where councils have decided too many uncontrolled extensions are harming the area's character
+- **Specific neighbourhoods** – Where councils have decided too many uncontrolled extensions are harming the area's character
 
-The direction is made formally by the local authority through a council decision. It's a blunt instrument—the council essentially says "we need to control everything here" rather than assessing each application individually.
+The direction is made formally by the local authority through a council decision. It's a blunt instrument - the council essentially says "we need to control everything here" rather than assessing each application individually.
 
 ## How to Check If Your Property Is Affected
 
@@ -43,7 +44,7 @@ Most councils will confirm within a week. Some publish their Article 4s on their
 
 ### Step 2: Check Your Council's Planning Policy Documents
 
-Many councils list Article 4 Directions in their Local Plan or planning policy statements. Search your council's website for "Article 4 Direction" and browse the list. You're looking for your postcode or neighborhood.
+Many councils list Article 4 Directions in their Local Plan or planning policy statements. Search your council's website for "Article 4 Direction" and browse the list. You're looking for your postcode or neighbourhood.
 
 ### Step 3: Ask Your Architect or Planning Consultant
 
@@ -63,20 +64,20 @@ If your property falls under an Article 4 Direction, here's what changes:
 
 **The important bit:** You can still do all this work. You just need to apply for planning permission first, rather than doing it as permitted development.
 
-The good news is that if the work is sensible and meets the council's planning policies, permission is usually granted. You're not being banned—you're being asked to go through the formal process.
+The good news is that if the work is sensible and meets the council's planning policies, permission is usually granted. You're not being banned - you're being asked to go through the formal process.
 
 ## Common Areas with Article 4 Directions
 
 Certain areas are much more likely to have Article 4 Directions in place:
 
-- **Historic town centers**
+- **Historic town centres**
 - **Conservation areas** (many have them automatically)
 - **Green Belt areas**
 - **Areas with flood risk**
 - **Areas around Listed Buildings**
-- **Neighborhood conservation districts**
+- **Neighbourhood conservation districts**
 
-London, for example, has Article 4 Directions across most conservation areas. If you're in a historic market town or a wealthy neighborhood with character properties, check.
+London, for example, has Article 4 Directions across most conservation areas. If you're in a historic market town or a wealthy neighbourhood with character properties, check.
 
 ## Real-World Impact on Your Timeline and Cost
 
@@ -84,7 +85,7 @@ If an Article 4 affects your project:
 
 - **Timeline:** Add 8–13 weeks for the formal planning application process (instead of the zero weeks for permitted development)
 - **Cost:** Budget £1,500–2,500 for architect drawings and the planning application fee (usually £200–500)
-- **Likelihood of approval:** If the work is reasonable and complies with local policy, approval is usually granted—but this depends on the council's mood and any objections from neighbors
+- **Likelihood of approval:** If the work is reasonable and complies with local policy, approval is usually granted - but this depends on the council's mood and any objections from neighbours
 
 ## One Important Distinction: Article 4 vs. Conservation Area
 

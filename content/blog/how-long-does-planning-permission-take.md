@@ -3,11 +3,12 @@ title: How Long Does Planning Permission Take? Realistic Timelines
 description: Planning application timelines, 8-week targets, pre-application advice, conditions, and the real-world total time from idea to completion.
 date: 2026-04-12
 tags: [planning permission timeline, planning application, building regs]
+heroImage: /images/blog/how-long-does-planning-permission-take.jpg
 ---
 
 One of the most common questions homeowners ask: "How long will planning take?"
 
-The answer most architects give is "8 to 13 weeks." That's technically correct—but it's incomplete. It's the decision time, not the total time. The real timeline from "I have an idea" to "work is finished" is much longer.
+The answer most architects give is "8 to 13 weeks." That's technically correct - but it's incomplete. It's the decision time, not the total time. The real timeline from "I have an idea" to "work is finished" is much longer.
 
 Here's the reality.
 
@@ -19,9 +20,9 @@ These are the statutory decision times set by the Planning and Compulsory Purcha
 - **Major applications (over certain thresholds):** 13 weeks
 - **Conservation area applications:** Often take the full 8 weeks, sometimes longer if there are queries
 
-This is the time for the council to review your application, consult neighbors, and issue a decision.
+This is the time for the council to review your application, consult neighbours, and issue a decision.
 
-**Important:** This clock starts **after** you submit a valid application—not before.
+**Important:** This clock starts **after** you submit a valid application - not before.
 
 ## The Real Timeline: 6 to 12 Months (Or More)
 
@@ -59,13 +60,13 @@ The council reviews the application. The clock runs for 8 weeks (13 for major ap
 
 What happens during this time:
 - Council reviews against local planning policy
-- Neighbors are consulted (21–28 day period; they can object)
+- Neighbours are consulted (21–28 day period; they can object)
 - Council planners write a report and recommendation
 - Application goes to planning committee (if contentious) or approved under delegated powers (if straightforward)
 
 **This is where delays often happen:**
 - Council planners are slow (happens constantly)
-- Neighbors object, triggering a committee hearing (adds 4–8 weeks)
+- Neighbours object, triggering a committee hearing (adds 4–8 weeks)
 - Council asks for more information or revised drawings (adds 2–4 weeks, extends the 8-week clock)
 
 **Total time so far:** 17–32 weeks
@@ -98,7 +99,7 @@ Once work is finished, a Building Control inspector visits to confirm the work m
 
 **Total time from start to finish: 22–46 weeks (5–11 months)**
 
-## But Wait—There's More
+## But Wait - There's More
 
 If your project is complex or contentious, add more time:
 
@@ -112,7 +113,7 @@ A contested planning application in a conservation area can take **6–12 months
 
 ## Real-World Examples
 
-### Example 1: Simple Rear Extension in a Normal Neighborhood
+### Example 1: Simple Rear Extension in a Normal Neighbourhood
 
 - Pre-app advice: 6 weeks
 - Drawings + statement: 6 weeks
@@ -127,7 +128,7 @@ A contested planning application in a conservation area can take **6–12 months
 - Pre-app advice: 8 weeks
 - Drawings + statement: 8 weeks
 - Submission + validation: 1 week
-- Decision period: 8 weeks initial, but neighbors object → goes to committee → adds 6 weeks
+- Decision period: 8 weeks initial, but neighbours object → goes to committee → adds 6 weeks
 - Condition discharge: 4 weeks (council asks for revisions)
 - Building Regs: 4 weeks
 - **Total: 39 weeks (9 months)**
@@ -155,13 +156,13 @@ A contested planning application in a conservation area can take **6–12 months
 
 5. **Respond quickly to council queries** – If they ask for information, send it within 48 hours. Delays on your end extend everything.
 
-6. **Minimize conditions** – During pre-app, ask what conditions are likely. Design to avoid them if possible.
+6. **Minimise conditions** – During pre-app, ask what conditions are likely. Design to avoid them if possible.
 
 7. **Don't use agents or planners who are slow** – Choose people with a good track record in your council area.
 
 ## One More Important Thing: Permission vs. Commencement
 
-Once you have planning permission, you have **3 years to start work** before the permission expires. Once work has "commenced" (which can mean almost anything—digging a foundation, placing a materials skip, etc.), the permission is "live."
+Once you have planning permission, you have **3 years to start work** before the permission expires. Once work has "commenced" (which can mean almost anything - digging a foundation, placing a materials skip, etc.), the permission is "live."
 
 But this doesn't mean you should rush. Many people get permission and don't build for 1–2 years. That's fine, as long as you've started something.
 
@@ -174,7 +175,7 @@ If you're planning a home improvement:
 - Budget 6–12 months from initial idea to breaking ground
 - Use that time wisely: do pre-app advice, refine your design, get Building Regs drawings ready in parallel
 
-The councils aren't slow to be difficult—they're just under-resourced and every application takes time.
+The councils aren't slow to be difficult - they're just under-resourced and every application takes time.
 
 ---
 

@@ -1,8 +1,9 @@
 ---
 title: 5 Things Your Architect Won't Tell You About Planning Permission
-description: Honest insights into the planning process that architects often gloss over—overcharging, unnecessary services, and what you actually need.
+description: Honest insights into the planning process that architects often gloss over - overcharging, unnecessary services, and what you actually need.
 date: 2026-04-06
 tags: [planning permission, architects, advice]
+heroImage: /images/blog/things-architects-wont-tell-you-about-planning.jpg
 ---
 
 Architects are trained to design beautiful buildings and navigate building regulations. But when it comes to planning permission, many blur the line between what's genuinely needed and what's an extra billable hour.
@@ -25,11 +26,11 @@ Many architects, when asked "do I need planning permission?", will say "let me d
 
 ## 2. The £5,000 Design Is Not That Different from the £2,000 One
 
-Architects often charge based on project complexity. A £2,000 extension design and a £5,000 one might differ only in detail—finishes, material specifications, site surveys.
+Architects often charge based on project complexity. A £2,000 extension design and a £5,000 one might differ only in detail - finishes, material specifications, site surveys.
 
-The core output—planning drawings, elevations, site plan, Design and Access Statement—is broadly the same.
+The core output - planning drawings, elevations, site plan, Design and Access Statement - is broadly the same.
 
-**Why the price difference?** Sometimes justified (listed building work, complex site issues). Often not—it's just where their practice has priced that service tier.
+**Why the price difference?** Sometimes justified (listed building work, complex site issues). Often not - it's just where their practice has priced that service tier.
 
 **Reality:** Many experienced architects can produce planning-quality drawings in 15-20 hours of work. At £75-100/hour (realistic industry rate), that's £1,125-2,000. Charges above that are mostly profit or padding.
 
@@ -102,10 +103,10 @@ When meeting with an architect, ask these questions:
 1. "What's included in your base fee, and what's optional extras?"
 2. "Has the council asked for any specialist reports, or are these your recommendations?"
 3. "Can we do a pre-application consultation first to confirm the design approach?"
-4. "What if we simplified the design to fit permitted development limits—would that reduce the cost?"
+4. "What if we simplified the design to fit permitted development limits - would that reduce the cost?"
 5. "Who is the structural engineer, and what's their typical scope for this project?"
 
-If they get defensive or try to justify why you "need" every service they offer, that's a sign they're optimizing for fees, not your interests.
+If they get defensive or try to justify why you "need" every service they offer, that's a sign they're optimising for fees, not your interests.
 
 ## The One Thing They're Right About: You Usually DO Need Someone
 
@@ -115,7 +116,7 @@ The right approach: hire an architect if planning permission is genuinely needed
 
 ## The Uncomfortable Truth
 
-The industry incentive is to maximize billable services. An architect who confidently says "You don't need planning permission—here's how to proceed with just Building Regulations" is turning away potential work.
+The industry incentive is to maximise billable services. An architect who confidently says "You don't need planning permission - here's how to proceed with just Building Regulations" is turning away potential work.
 
 An architect who says "Let's do a full pre-application consultation first" is being honest, not profitable.
 

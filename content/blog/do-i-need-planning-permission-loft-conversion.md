@@ -3,17 +3,18 @@ title: Do I Need Planning Permission for a Loft Conversion?
 description: Understanding when loft conversions need planning permission, permitted development rights, and the rules for dormers and conservation areas.
 date: 2026-04-09
 tags: [loft conversion, planning permission, permitted development]
+heroImage: /images/blog/do-i-need-planning-permission-loft-conversion.jpg
 ---
 
 Loft conversions are one of the most popular home improvements in the UK, but they also create one of the most common questions: **do I need planning permission?**
 
-The answer is usually "no" — but there are important exceptions that could catch you out. Here's what you need to know.
+The answer is usually "no"  -  but there are important exceptions that could catch you out. Here's what you need to know.
 
 ## The General Rule: Loft Conversions Are Often Permitted Development
 
 In most cases, a loft conversion into a habitable room is **permitted development**. This means you don't need planning permission from your local authority. However, you still need to:
 
-- **Obtain Building Regulation approval** — this is separate from planning permission and checks structural safety, fire safety, and insulation standards
+- **Obtain Building Regulation approval**  -  this is separate from planning permission and checks structural safety, fire safety, and insulation standards
 - **Notify your local authority** via a Building Control application (or use an Approved Inspector)
 
 This is a crucial distinction that many homeowners miss. Just because you don't need planning permission doesn't mean you can start work tomorrow.
@@ -69,7 +70,7 @@ Skipping Building Regulations is illegal and creates a huge liability if you eve
 
 If you're in a semi-detached or terraced house, you likely need to serve a **Party Wall Notice** under the Party Wall etc. Act 1996. This gives your neighbour formal notice of the work and their right to appoint a surveyor to monitor.
 
-This is not planning permission or Building Regulations — it's a separate legal requirement that protects your neighbour's property rights. If you don't serve notice and your work damages their property, they can claim compensation.
+This is not planning permission or Building Regulations  -  it's a separate legal requirement that protects your neighbour's property rights. If you don't serve notice and your work damages their property, they can claim compensation.
 
 ## Conservation Area Checklist
 
@@ -94,11 +95,11 @@ If your home is listed:
 
 Here's the practical path:
 
-1. **Check if your property is listed or in a conservation area** — use the UK Heritage List or search your council's website (takes 5 minutes)
-2. **Ask your council directly about permitted development** — email planning@yourcouncil.gov.uk with a photo and brief description. They usually respond within a week.
-3. **Have your loft surveyed** — a structural surveyor (£300-500) will check if the conversion is feasible and inform your Building Regulations design
-4. **Hire a Building Control-approved designer or engineer** — they'll prepare the design and submit for approval
-5. **Engage an Approved Inspector or notify Building Control** — don't guess about this step
+1. **Check if your property is listed or in a conservation area**  -  use the UK Heritage List or search your council's website (takes 5 minutes)
+2. **Ask your council directly about permitted development**  -  email planning@yourcouncil.gov.uk with a photo and brief description. They usually respond within a week.
+3. **Have your loft surveyed**  -  a structural surveyor (£300-500) will check if the conversion is feasible and inform your Building Regulations design
+4. **Hire a Building Control-approved designer or engineer**  -  they'll prepare the design and submit for approval
+5. **Engage an Approved Inspector or notify Building Control**  -  don't guess about this step
 
 ## The One Rule You Cannot Break
 
@@ -106,10 +107,10 @@ Here's the practical path:
 
 ## Final Thought
 
-Most loft conversions don't need planning permission, which is why they're so popular. But the lack of a planning requirement doesn't mean there are no rules — it just means the rules are different (Building Regulations, Party Wall, potential Conservation Area issues).
+Most loft conversions don't need planning permission, which is why they're so popular. But the lack of a planning requirement doesn't mean there are no rules  -  it just means the rules are different (Building Regulations, Party Wall, potential Conservation Area issues).
 
 Take 30 minutes to check your property status and ask your council. That single step prevents costly mistakes and delays.
 
 ---
 
-**Check your project now** — use PlanCheck to understand if planning permission applies to your loft conversion and get instant guidance tailored to your location and property type. [Start your assessment now.](/)
+**Check your project now**  -  use PlanCheck to understand if planning permission applies to your loft conversion and get instant guidance tailored to your location and property type. [Start your assessment now.](/)

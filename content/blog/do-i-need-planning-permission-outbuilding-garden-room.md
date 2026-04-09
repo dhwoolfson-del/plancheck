@@ -1,15 +1,16 @@
 ---
 title: Do I Need Planning Permission for an Outbuilding or Garden Room?
-description: Garden rooms, garden offices, summer houses—when you need planning permission and the permitted development rules that apply.
+description: Garden rooms, garden offices, summer houses - when you need planning permission and the permitted development rules that apply.
 date: 2026-04-11
 tags: [outbuilding, garden room, planning permission, permitted development]
+heroImage: /images/blog/do-i-need-planning-permission-outbuilding-garden-room.jpg
 ---
 
 Garden rooms and outbuildings have exploded in popularity. They're cheaper and faster than extensions, and most of the time, you don't need planning permission.
 
 But there are rules. Get them wrong, and you could find yourself forced to remove an expensive new building.
 
-Here's exactly when a garden room or outbuilding needs planning permission—and when it doesn't.
+Here's exactly when a garden room or outbuilding needs planning permission - and when it doesn't.
 
 ## The Good News: Most Garden Rooms Are Permitted Development
 
@@ -40,7 +41,7 @@ These limits apply to the building itself, measured from ground level.
 
 - You can have doors and windows
 - Walls should be of materials "reasonably in keeping" with the existing house (not a strict match, but not wildly different)
-- Walls can be masonry, timber, or modern materials—brick, wood, composite cladding all work
+- Walls can be masonry, timber, or modern materials - brick, wood, composite cladding all work
 
 ### No Business Use (Usually)
 
@@ -146,7 +147,7 @@ The same rules apply to greenhouses, sheds, and summer houses as to garden rooms
 4. **Look at the location:** Will it be visible from the public road? If yes, ask your council
 5. **Ask your council:** "Is my property suitable for a garden room under permitted development?" Most councils confirm within a week
 
-Don't rely on guesses or "my neighbor did it without permission." Every property is different, and planning enforcement is unpredictable.
+Don't rely on guesses or "my neighbour did it without permission." Every property is different, and planning enforcement is unpredictable.
 
 ## One Important Thing: Building Without Permission
 

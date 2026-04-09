@@ -5,16 +5,16 @@ import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 
 const PROJECT_TYPES = [
-  { id: 'rear_extension', label: 'Rear Extension', icon: '🏠' },
-  { id: 'side_extension', label: 'Side Extension', icon: '🏘️' },
-  { id: 'loft_conversion', label: 'Loft Conversion', icon: '🔺' },
-  { id: 'outbuilding', label: 'Outbuilding / Garden Room', icon: '🏡' },
-  { id: 'porch', label: 'Porch', icon: '🚪' },
-  { id: 'driveway', label: 'Driveway / Hardstanding', icon: '🅿️' },
-  { id: 'fence_wall', label: 'Fence, Wall or Gate', icon: '🧱' },
-  { id: 'solar_panels', label: 'Solar Panels', icon: '☀️' },
-  { id: 'change_of_use', label: 'Change of Use', icon: '🔄' },
-  { id: 'other', label: 'Other Project', icon: '📋' },
+  { id: 'rear_extension', label: 'Rear Extension' },
+  { id: 'side_extension', label: 'Side Extension' },
+  { id: 'loft_conversion', label: 'Loft Conversion' },
+  { id: 'outbuilding', label: 'Outbuilding / Garden Room' },
+  { id: 'porch', label: 'Porch' },
+  { id: 'driveway', label: 'Driveway / Hardstanding' },
+  { id: 'fence_wall', label: 'Fence, Wall or Gate' },
+  { id: 'solar_panels', label: 'Solar Panels' },
+  { id: 'change_of_use', label: 'Change of Use' },
+  { id: 'other', label: 'Other Project' },
 ];
 
 const PROPERTY_TYPES = [
@@ -352,7 +352,6 @@ export default function Home() {
                 form.projectType === pt.id ? 'border-brand-500 bg-brand-50' : 'border-gray-200'
               }`}
             >
-              <div className="text-2xl mb-1">{pt.icon}</div>
               <div className="text-sm font-medium">{pt.label}</div>
             </button>
           ))}
