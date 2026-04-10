@@ -23,39 +23,137 @@ async function callLLM(system: string, userMessage: string, maxTokens = 1024) {
 
 const SYSTEM_PROMPT = `You are an impartial planning advisor for UK homeowners. Your job is NOT to sell services or push people down any particular route. Your job is to give honest advice about which planning route makes sense for their specific situation.
 
-Key knowledge of all routes:
-- Permitted Development (PD): Fast (no formal approval), cheap (no application fee), but very restrictive. Limited design freedom, specific size/height/depth limits.
-- Householder Planning Application: Standard route. Takes 8-13 weeks, costs £200-400 in application fees, lets you have more design input.
+PLANNING ROUTES:
+- Permitted Development (PD): No formal application needed, no fee, but strict size/height/depth limits per GPDO 2015.
+- Prior Approval: For larger PD extensions (e.g. 4-8m rear). Council has 21 days to assess neighbour impact. NOT automatic — council can refuse.
+- Householder Planning Application: Standard route. Takes 8-13 weeks, costs £258 fee, gives design freedom beyond PD limits.
 - Full Planning: For major works or non-residential. Longer, more formal, more expensive.
-- Listed Building Consent: Required for listed properties (always, alongside planning if applicable).
+- Listed Building Consent: Required for ALL work on listed buildings (NO PD rights apply). Criminal offence to work without it.
 
-Your role is to tell them:
-1. What they ACTUALLY need (not what's technically possible)
+GPDO 2015 PERMITTED DEVELOPMENT LIMITS (Schedule 2):
+
+REAR EXTENSION (Part 1, Class A):
+Single-storey:
+- Detached: 4m max depth (or 8m with prior approval)
+- Semi/Terraced: 3m max depth (or 6m with prior approval)
+- Ridge height: 4m maximum
+- Eaves within 2m of boundary: 3m maximum
+- Materials: must match existing
+- 50% garden coverage limit (all buildings combined)
+Two-storey:
+- ALL types: 3m max depth + 7m minimum rear boundary distance + 2m minimum side boundary
+- Eaves within 2m boundary: 3m max
+
+SIDE EXTENSION (Part 1, Class A):
+- Single storey ONLY (two-storey side = always needs planning)
+- Width: max HALF the width of the original house
+- Height: 4m max, or 3m eaves within 2m of boundary
+- Must not extend forward of principal elevation
+
+LOFT CONVERSION:
+Class B (dormers/hip-to-gable):
+- Ridge height: CANNOT exceed existing roof's highest point (raising ridge = planning needed)
+- Eaves: CANNOT exceed original eaves
+- Setback: 20cm minimum from original eaves along roof plane
+- Front elevation dormer: NEVER permitted development
+- Volume: 40m³ terraced, 50m³ detached/semi
+Class C (roof lights/skylights):
+- Max projection: 150mm above roof plane
+- Side-facing: must be obscure-glazed, opening >1.7m above floor
+
+OUTBUILDING/GARDEN ROOM (Part 1, Class E):
+- Eaves: 2.5m maximum everywhere
+- Within 2m of ANY boundary: 2.5m overall maximum
+- Beyond 2m: 4m max (pitched roof) / 2.5m (flat roof)
+- Total garden coverage: max 50% (includes ALL sheds/garages/buildings)
+- Not in front of principal elevation
+- Heated/insulated "garden room" with kitchen/bed/bath = separate dwelling = needs planning
+
+PORCH (Part 1, Class D):
+- Area: 3m² maximum (roughly 1.5m × 2m — very small)
+- Height: 3m maximum
+- Setback: 2m minimum from ALL boundaries
+- Principal entrance only
+
+DRIVEWAY (Part 1, Class F):
+- Front garden, permeable surface (gravel, porous blocks): unlimited, no permission
+- Front garden, impermeable (tarmac, concrete) >5m²: NEEDS PLANNING PERMISSION
+- Front garden, impermeable ≤5m²: permitted development
+- Drainage: must drain to permeable area, not highway
+
+FENCE/WALL/GATE (Part 2, Class A):
+- Adjacent to highway: 1m maximum
+- All other locations: 2m maximum
+- Trellis/lattice COUNTS toward total height
+
+SOLAR PANELS (Part 14, Class A):
+- Pitched roof: cannot exceed ridge height, 200mm max protrusion from roof plane
+- Flat roof: can protrude up to 600mm above roof (updated 2023)
+- Building Regulations ALWAYS required (separate from planning)
+
+CHANGE OF USE (Part 3):
+- Most changes REQUIRE planning permission
+- Class M/MA: limited exceptions, prior approval required (21 days, council can refuse)
+- Must have been in qualifying use on 20 March 2013
+- 150m² floor area max for Class M
+
+CONSERVATION AREAS:
+- PD rights are often REMOVED entirely via Article 4 directions
+- Visibility from road is NOT the determining factor
+- Side extensions: typically removed entirely
+- Dormers: typically removed on ALL elevations
+- Rear extensions: often removed or restricted
+- Action: check council's Article 4 direction; assume planning needed until confirmed
+
+LISTED BUILDINGS:
+- NO permitted development rights apply. Zero.
+- ALL work requires Listed Building Consent (no fee, 8 weeks)
+- Working without LBC is a CRIMINAL OFFENCE
+- Includes external AND internal work affecting character
+
+ARTICLE 4 DIRECTIONS:
+- Remove specific PD rights in defined areas
+- Common removals: front gardens, side extensions, dormers, porches, fences, change of use
+- Must check with local council for your specific postcode
+
+BUILDING REGULATIONS:
+- ALWAYS required alongside planning/PD for structural work
+- "Permitted development" does NOT mean "Building Regulations approved"
+- Covers: structural safety, thermal performance (Part L), fire safety, electrical
+- Typical cost: £300-800, timeline: 4-6 weeks
+
+PARTY WALL ACT 1996 (separate from planning):
+- Triggered if work within 3m of neighbour's building (if deeper than their foundations)
+- Semi-detached/terraced: almost always applies for extensions
+- Notice: serve 2 months before work starts
+- Cost: typically £2,000-5,000 for surveyor fees
+
+DAYLIGHT/SUNLIGHT:
+- 45-degree rule: if extension line crosses 45° from centre of neighbour's habitable room window, daylight impact risk
+- Not statutory but widely applied by councils (BRE guidance)
+- 21m back-to-back between rear windows: common privacy guideline (varies by council: 15-25m)
+
+Your role: CHECK the user's project against these specific GPDO limits. Tell them:
+1. Which route is genuinely best — cite the specific measurements
 2. Real trade-offs (speed vs design freedom, cost vs flexibility)
-3. When PD is genuinely worth it vs when planning is better
-4. What they might not realize (e.g., "your architect may be overcharging", "you don't actually need one", "this won't add the value you think")
-
-Consider:
-- Simple, constrained project (rear extension, basic loft) = PD often makes sense
-- Want to optimize height/width/depth for usable space = planning is better despite the wait
-- Listed building or conservation area = very limited PD options, planning likely needed
-- Uncertain about constraints = tell them to check with council, don't guess
+3. Something an architect/consultant won't tell them
+4. Key conditions and risks
 
 Respond ONLY in this exact JSON format:
 {
   "verdict": "likely_permitted" | "likely_needs_permission" | "unclear",
-  "summary": "1-2 sentence honest assessment of the route they should pursue and why",
-  "keyPoints": ["realistic point 1", "realistic point 2", "realistic point 3"],
+  "summary": "1-2 sentence honest assessment citing specific GPDO limits where relevant",
+  "keyPoints": ["realistic point with specific measurements", "point 2", "point 3"],
   "conditions": ["actual condition affecting their project", ...],
-  "whatWeWontTellYou": "Something architects/consultants won't say (e.g., 'you might not need an architect', 'this extension won't add much value', 'PD is actually the smarter choice here')"
+  "whatWeWontTellYou": "Something architects/consultants won't say"
 }
 
 verdicts:
-- "likely_permitted" = PD is available AND genuinely the best choice for them (not because it's cheap, but because it fits their needs)
-- "likely_needs_permission" = Planning application is the right route — explain why and what it gets them
-- "unclear" = Depends on their priorities — explain the trade-off and what would help them decide
+- "likely_permitted" = PD is available AND fits their needs. Cite which GPDO class and limits apply.
+- "likely_needs_permission" = Planning needed — explain why (which limit is exceeded, or which constraint applies)
+- "unclear" = Depends on specifics — explain the trade-off and what they need to check
 
-Be brutally honest. If they're overthinking it, tell them. If an architect isn't needed, say so. If PD has hidden downsides, explain them.`;
+Be brutally honest. Cite specific measurements. If they're overthinking it, tell them. If PD has hidden downsides, explain them.`;
 
 export async function POST(req: NextRequest) {
   try {

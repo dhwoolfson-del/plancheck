@@ -213,7 +213,7 @@ export default function ResultPage() {
             <h2 className="font-bold text-xl mb-2">Get Your Full Property Assessment</h2>
             <p className="text-brand-100 mb-4">
               Include your actual property constraints, nearby planning decisions from your area,
-              detailed GPDO analysis, and step-by-step guidance — all for just £29.
+              detailed GPDO analysis, and step-by-step guidance — all for just £79.
             </p>
             <ul className="space-y-1 text-brand-100 text-sm mb-6">
               <li>✓ Your detected property constraints</li>
@@ -228,7 +228,7 @@ export default function ResultPage() {
               disabled={loading}
               className="w-full bg-white text-brand-900 py-3 rounded-xl font-semibold hover:bg-brand-50 transition-colors"
             >
-              {loading ? 'Redirecting to checkout...' : 'Get Full Assessment — £29'}
+              {loading ? 'Redirecting to checkout...' : 'Get Full Assessment — £79'}
             </button>
           </div>
         )}
