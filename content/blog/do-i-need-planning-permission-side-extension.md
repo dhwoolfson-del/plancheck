@@ -32,13 +32,7 @@ If a previous owner already built a side extension, that doesn't count as "origi
 
 ### 1. Two-Storey Side Extensions
 
-Two-storey side extensions almost always need planning permission. The permitted development rules allow single-storey side extensions, but two-storey ones must:
-
-- Be set back at least **7 metres from the rear boundary**
-- Not exceed the height of the existing roof ridge
-- Be at least **1 metre from any side boundary**
-
-Even if these conditions are met, many councils require a planning application for two-storey side extensions because of the impact on neighbours and streetscape.
+Two-storey side extensions always need planning permission. There is no permitted development route for a two-storey side extension under the GPDO. You will need to submit a householder planning application (currently £258, 8-13 weeks).
 
 ### 2. Your Property Is in a Conservation Area or AONB
 

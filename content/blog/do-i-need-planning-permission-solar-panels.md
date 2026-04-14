@@ -14,14 +14,14 @@ Rooftop solar panels (photovoltaic or thermal) on a house are permitted developm
 
 - **Panels must not protrude more than 200mm** above the plane of the roof slope
 - **No panel can be higher than the highest point of the roof** (excluding the chimney)
-- **Panels on a flat roof** must not protrude more than 1 metre above the highest point of the roof (or be within 1 metre of the outer edge)
+- **Panels on a flat roof** must not protrude more than 600mm above the highest point of the roof (updated November 2023), and must not be within 1 metre of the outer edge of the roof
 - **Panels should be sited to minimise their visual impact** on the external appearance of the building and the amenity of the area
 
 For most standard installations on a pitched roof, these conditions are easily met.
 
 ## Ground-Mounted Solar Panels
 
-You can install standalone (ground-mounted) solar panels in your garden without planning permission if:
+Ground-mounted solar panels generally need planning permission. However, there is a limited permitted development allowance if all of these conditions are met:
 
 - **The array is no more than 4 metres high** (or 2.5 metres within 2 metres of a boundary)
 - **The total area of all ground-mounted panels is no more than 9 square metres** (per panel or array)

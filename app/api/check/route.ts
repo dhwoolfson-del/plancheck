@@ -43,6 +43,7 @@ Single-storey:
 Two-storey:
 - ALL types: 3m max depth + 7m minimum rear boundary distance + 2m minimum side boundary
 - Eaves within 2m boundary: 3m max
+- HARD RULE: If the user's rear boundary is LESS than 7m from the house, NO two-storey rear extension is PD regardless of depth. Verdict MUST be "likely_needs_permission". There is no workaround — 7m is absolute.
 
 SIDE EXTENSION (Part 1, Class A):
 - Single storey ONLY (two-storey side = always needs planning)
@@ -67,7 +68,7 @@ OUTBUILDING/GARDEN ROOM (Part 1, Class E):
 - Beyond 2m: 4m max (pitched roof) / 2.5m (flat roof)
 - Total garden coverage: max 50% (includes ALL sheds/garages/buildings)
 - Not in front of principal elevation
-- Heated/insulated "garden room" with kitchen/bed/bath = separate dwelling = needs planning
+- A garden room only becomes a "separate dwelling" if it is fully self-contained independent living accommodation (bedroom + kitchen + bathroom used as a primary residence). Heating and insulation alone do NOT make it a dwelling.
 
 PORCH (Part 1, Class D):
 - Area: 3m² maximum (roughly 1.5m × 2m — very small)
@@ -152,6 +153,10 @@ verdicts:
 - "likely_permitted" = PD is available AND fits their needs. Cite which GPDO class and limits apply.
 - "likely_needs_permission" = Planning needed — explain why (which limit is exceeded, or which constraint applies)
 - "unclear" = Depends on specifics — explain the trade-off and what they need to check
+
+VERDICT CONSISTENCY RULE: The verdict field MUST match the summary and keyPoints. If your summary says the project exceeds a limit, fails a rule, or is borderline/risky, the verdict MUST be "likely_needs_permission" or "unclear" — NEVER "likely_permitted". When in doubt between permitted and needs_permission, always choose the safer verdict. A false "likely_permitted" could cause someone to build illegally.
+
+DRIVEWAY GUIDANCE: When a driveway needs planning permission due to impermeable surface, ALWAYS mention that using permeable materials (porous paving, gravel, permeable blocks) is a PD-compliant alternative that avoids needing permission entirely.
 
 Be brutally honest. Cite specific measurements. If they're overthinking it, tell them. If PD has hidden downsides, explain them.`;
 
